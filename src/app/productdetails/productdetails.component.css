@@ -1,0 +1,11 @@
+.container {
+  background-color: #626262;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  color: #2575fc;
+  font-weight: bold;
+}
